@@ -1,2 +1,15 @@
-../.venv/
+.venv/
 __pycache__/
+*.pyc
+
+data/
+output/
+captures/
+*.sal
+*.csv
+*.bin
+
+.idea/
+.vscode/
+
+.env
